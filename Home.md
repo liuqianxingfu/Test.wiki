@@ -1,0 +1,1 @@
+"0".equals(boxmallOrder.getInvoiceTitleType())?"个人:":"公司:")+boxmallOrder.getInvoiceTitleContent()
